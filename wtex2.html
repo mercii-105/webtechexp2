@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writer's Portfolio Feedback</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f0f0f0 0%, #ffffff 100%);
+      margin: 0;
+      padding: 0;
+      min-height: 200vh;
+    }
+    header {
+      background-color: #3e3e3e;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      font-size: 2rem;
+    }
+    form {
+      max-width: 700px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    fieldset {
+      border: none;
+      margin-bottom: 2rem;
+    }
+    label {
+      display: block;
+      margin: 1rem 0 0.5rem;
+      font-weight: 600;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .btns {
+      display: flex;
+      justify-content: space-between;
+    }
+    input[type="submit"], input[type="reset"] {
+      width: 48%;
+      background-color: #3e3e3e;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      border: none;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #555;
+    }
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Ruskin Bond Writers' Portfolio Submission
+  </header>
+
+  <form>
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required maxlength="50" placeholder="e.g. Ruskin Bond">
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required placeholder="e.g. ruskin@example.com">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required minlength="6" maxlength="20">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required placeholder="10-digit number">
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="experience">Years of Experience</label>
+      <input type="number" id="experience" name="experience" min="0" max="50" required>
+
+      <label for="website">Personal Website/Portfolio</label>
+      <input type="url" id="website" name="website" placeholder="https://">
+
+      <label for="search">Search Interests</label>
+      <input type="search" id="search" name="search" placeholder="e.g. nature writing, children’s fiction">
+    </fieldset>
+
+    <fieldset>
+      <legend>Writing Preferences</legend>
+
+      <label>Preferred Genre</label>
+      <input type="radio" id="fiction" name="genre" value="Fiction" required>
+      <label for="fiction">Fiction</label>
+      <input type="radio" id="nonfiction" name="genre" value="Non-fiction">
+      <label for="nonfiction">Non-fiction</label>
+
+      <label>Writing Themes (select all that apply):</label>
+      <input type="checkbox" id="nature" name="themes" value="Nature">
+      <label for="nature">Nature</label>
+      <input type="checkbox" id="childhood" name="themes" value="Childhood">
+      <label for="childhood">Childhood</label>
+      <input type="checkbox" id="travel" name="themes" value="Travel">
+      <label for="travel">Travel</label>
+      <input type="checkbox" id="mystery" name="themes" value="Mystery">
+      <label for="mystery">Mystery</label>
+
+      <label for="language">Preferred Language</label>
+      <select id="language" name="language">
+        <option value="English">English</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Bengali">Bengali</option>
+        <option value="Malayalam">Malayalam</option>
+        <option value="Tamil">Tamil</option>
+      </select>
+
+      <label for="bio">Short Biography</label>
+      <textarea id="bio" name="bio" placeholder="Tell us about yourself as a writer...">I began writing at a young age...</textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Submission</legend>
+
+      <label for="manuscript">Upload Your Work</label>
+      <input type="file" id="manuscript" name="manuscript" required>
+
+      <label for="progress">Profile Completion</label>
+      <progress id="progress" value="70" max="100">70%</progress>
+    </fieldset>
+
+    <div class="btns">
+      <input type="submit" value="Submit Portfolio">
+      <input type="reset" value="Reset Form">
+    </div>
+  </form>
+
+  <div class="footer">
+    &copy; 2025 Ruskin Bond Literary Foundation | Designed with ❤️ for storytelling.
+  </div>
+</body>
+</html>
